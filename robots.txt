@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://norm-vpn.github.io/sitemap.xml

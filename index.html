@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Favicon -->
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<!-- Favicon (stable for Yandex & browsers) -->
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<meta content="#0a0f25" name="theme-color"/>
+<!-- Primary Meta Tags -->
+<title>Норм VPN — быстрый VPN в Telegram с пробным периодом</title>
+<link href="https://norm-vpn.github.io/" rel="canonical"/>
+<meta content="Норм VPN — Telegram-бот с VPN для безопасного интернета, защиты данных и стабильного доступа к сайтам. Пробный период 3 дня." name="description"/>
+<meta content="впн, vpn, бесплатный впн, скачать впн, лучший впн, норм VPN, защитить интернет, обход блокировок, безопасный интернет, скрыть IP, рабочий интернет" name="keywords"/>
+<meta content="Norm VPN" name="author"/>
+<!-- Open Graph / Facebook -->
+<meta content="website" property="og:type"/>
+<meta content="https://norm-vpn.github.io/" property="og:url"/>
+<meta content="Норм VPN — быстрый VPN в Telegram с пробным периодом" property="og:title"/>
+<meta content="Норм VPN — Telegram-бот с VPN для безопасного интернета, защиты данных и стабильного доступа к сайтам. Пробный период 3 дня." property="og:description"/>
+<meta content="https://norm-vpn.github.io/assets/hero.png" property="og:image"/>
+<!-- Twitter -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Норм VPN — быстрый VPN в Telegram с пробным периодом" name="twitter:title"/>
+<meta content="Норм VPN — Telegram-бот с VPN для безопасного интернета, защиты данных и стабильного доступа к сайтам. Пробный период 3 дня." name="twitter:description"/>
+<meta content="https://norm-vpn.github.io/assets/hero.png" name="twitter:image"/>
+<!-- Geographical Meta Tags -->
+<!-- Данные о регионе и координатах помогают поисковым системам понять географию бизнеса -->
+<meta content="RU" name="geo.region"/>
+<meta content="Moscow" name="geo.placename"/>
+<meta content="55.7558;37.6173" name="geo.position"/>
+<meta content="55.7558, 37.6173" name="ICBM"/>
+<!-- Structured Data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Норм VPN",
+  "description": "Норм VPN — сервис виртуальной частной сети, обеспечивающий безопасный доступ в Интернет, защиту данных и обход блокировок.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Norm VPN"
+  },
+  "image": "https://norm-vpn.github.io/assets/hero.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "RUB",
+    "priceValidUntil": "2026-12-31",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Норм VPN",
+  "url": "https://norm-vpn.github.io/",
+  "logo": "https://norm-vpn.github.io/assets/hero.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Норм VPN",
+  "url": "https://norm-vpn.github.io/"
+}
+</script>
+<!-- Preconnect and Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@700&amp;display=swap" rel="stylesheet"/>
+<style>
+      /* Base styles */
+      body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(180deg, #0a0f25 0%, #0f2255 100%);
+        color: #ffffff;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* Layout Container */
+      .container {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      header {
+        width: 100%;
+        padding: 20px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(10, 15, 37, 0.9);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 24px;
+      }
+
+      .nav-links a {
+        font-weight: 600;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: #00c4ff;
+      }
+
+      .cta-button {
+        background: linear-gradient(90deg, #7758ff 0%, #00c4ff 100%);
+        color: #ffffff;
+        padding: 12px 24px;
+        border-radius: 24px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .cta-button:hover {
+        opacity: 0.9;
+      }
+
+      .button-group {
+        margin-top: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .service-btn {
+        display: inline-block;
+        padding: 14px 28px;
+        border-radius: 28px;
+        font-weight: 600;
+        color: #ffffff;
+        transition: opacity 0.3s ease;
+      }
+
+      .norm-btn {
+        background: linear-gradient(90deg, #7758ff 0%, #00c4ff 100%);
+      }
+
+      .vpnus-btn {
+        background: linear-gradient(90deg, #00c4ff 0%, #7758ff 100%);
+      }
+
+      .service-btn:hover {
+        opacity: 0.9;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 100px 0 80px 0;
+        text-align: center;
+      }
+
+      .hero-text {
+        max-width: 800px;
+        margin-bottom: 60px;
+      }
+
+      .hero h1 {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 56px;
+        margin: 0 0 24px 0;
+        line-height: 1.2;
+        background: linear-gradient(90deg, #ffffff 0%, #00c4ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .hero-subtitle {
+        font-size: 22px;
+        margin-bottom: 16px;
+        color: #cfd9f5;
+        font-weight: 600;
+      }
+
+      .hero p {
+        font-size: 18px;
+        margin-bottom: 40px;
+        color: #cfd9f5;
+        line-height: 1.8;
+      }
+
+      .hero-media {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+      }
+
+      .hero img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        border-radius: 24px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      /* What Can VPN Do Section - в стиле shmalala.com */
+      .what-can-section {
+        padding: 100px 0;
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .section-title {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 42px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 60px;
+        color: #ffffff;
+      }
+
+      .capabilities-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 32px;
+        margin-bottom: 60px;
+      }
+
+      .capability-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 32px;
+        transition: all 0.3s ease;
+        text-align: left;
+      }
+
+      .capability-card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(0, 196, 255, 0.3);
+      }
+
+      .capability-icon {
+        font-size: 48px;
+        margin-bottom: 20px;
+        display: block;
+      }
+
+      .capability-title {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #ffffff;
+      }
+
+      .capability-desc {
+        font-size: 16px;
+        color: #cfd9f5;
+        line-height: 1.7;
+      }
+
+      /* SEO Text Sections */
+      .seo-section {
+        padding: 80px 0;
+      }
+
+      .seo-content {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .seo-content h2 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 24px;
+        color: #ffffff;
+      }
+
+      .seo-content h3 {
+        font-size: 24px;
+        font-weight: 600;
+        margin-top: 32px;
+        margin-bottom: 16px;
+        color: #00c4ff;
+      }
+
+      .seo-content p {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #dbe2f9;
+        margin-bottom: 20px;
+      }
+
+      .seo-content ul {
+        margin: 20px 0;
+        padding-left: 24px;
+      }
+
+      .seo-content li {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #dbe2f9;
+        margin-bottom: 12px;
+      }
+
+      /* Benefits Section */
+      .benefits-section {
+        padding: 100px 0;
+      }
+
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+      }
+
+      .benefit-item {
+        text-align: center;
+      }
+
+      .benefit-number {
+        font-size: 48px;
+        font-weight: 700;
+        color: #00c4ff;
+        margin-bottom: 12px;
+      }
+
+      .benefit-text {
+        font-size: 18px;
+        color: #cfd9f5;
+      }
+
+      /* Footer */
+      footer {
+        padding: 40px 0;
+        text-align: center;
+        color: #7f8dca;
+        font-size: 14px;
+      }
+
+      /* Media Queries */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 36px;
+        }
+        .hero-subtitle {
+          font-size: 18px;
+        }
+        .hero img {
+          max-width: 100%;
+        }
+        .nav-links {
+          gap: 16px;
+        }
+        .section-title {
+          font-size: 32px;
+        }
+        .capabilities-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .seo-content h2 {
+          font-size: 28px;
+        }
+        .seo-content h3 {
+          font-size: 20px;
+        }
+        .seo-content p,
+        .seo-content li {
+          font-size: 16px;
+        }
+      }
+    </style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="logo" style="font-weight: 700; font-size: 24px;">Норм VPN</div>
+<nav aria-label="Основная навигация" class="nav-links">
+<a href="/">Главная</a>
+<a href="/blog/">Блог</a>
+</nav>
+<a class="cta-button" href="https://t.me/normwpn_bot?start=partner_228691787">3 дня бесплатно</a>
+</div>
+</header>
+<main>
+<section class="container hero">
+<div class="hero-text">
+<h1>Норм VPN</h1>
+<div class="hero-subtitle">Телеграм-бот с VPN-сервисом для безопасного интернета</div>
+<p>Бот помогает настроить VPN-соединение, выбрать оптимальный сервер и защитить ваши данные. Подключение — в один клик через Telegram.</p>
+<div class="button-group" style="justify-content: center;">
+<a class="service-btn norm-btn" href="https://t.me/normwpn_bot?start=partner_228691787" style="font-size: 18px; padding: 16px 32px;">ДОБАВИТЬ БОТА</a>
+<a class="service-btn vpnus-btn" href="https://t.me/vpnusvpn_bot?start=invite_246079" style="font-size: 18px; padding: 16px 32px;">PRO ВЕРСИЯ</a>
+</div>
+</div>
+<div class="hero-media">
+<picture>
+<source srcset="/assets/hero.webp" type="image/webp"/>
+<img alt="Норм VPN — интерфейс бота в Telegram" decoding="async" fetchpriority="high" height="1536" src="/assets/hero.png" width="1024"/>
+</picture>
+</div>
+</section>
+<section class="what-can-section">
+<div class="container">
+<h2 class="section-title">Что умеет VPN?</h2>
+<div class="capabilities-grid">
+<div class="capability-card"><span class="capability-icon">🔒</span><h3 class="capability-title">Защита данных</h3><p class="capability-desc">Трафик шифруется современными протоколами. IP-адрес скрыт, личные данные защищены от хакеров и провайдеров.</p></div>
+<div class="capability-card"><span class="capability-icon">🌍</span><h3 class="capability-title">Доступ к сайтам</h3><p class="capability-desc">Сервис помогает открывать сайты и приложения, которые работают нестабильно или недоступны в обычной сети.</p></div>
+<div class="capability-card"><span class="capability-icon">⚡</span><h3 class="capability-title">Высокая скорость</h3><p class="capability-desc">Оптимизированные серверы снижают потерю скорости. Можно смотреть видео, общаться и играть без лишних лагов.</p></div>
+<div class="capability-card"><span class="capability-icon">🎮</span><h3 class="capability-title">Для игр</h3><p class="capability-desc">Подходит для Roblox, Brawl Stars и других игр, где важны стабильное соединение, защита и нормальный пинг.</p></div>
+<div class="capability-card"><span class="capability-icon">📱</span><h3 class="capability-title">Все устройства</h3><p class="capability-desc">Работает на Windows, macOS, Android, iOS, в браузерах и на роутерах. Один сервис — для разных сценариев.</p></div>
+<div class="capability-card"><span class="capability-icon">🛡️</span><h3 class="capability-title">Приватность</h3><p class="capability-desc">Политика без логов, Kill Switch и защита от утечек DNS помогают держать личные данные под контролем.</p></div>
+</div>
+</div>
+</section>
+<section class="benefits-section">
+<div class="container">
+<h2 class="section-title">Почему выбирают Норм VPN?</h2>
+<div class="benefits-grid">
+<div class="benefit-item"><div class="benefit-number">3 дня</div><div class="benefit-text">бесплатного пробного периода</div></div>
+<div class="benefit-item"><div class="benefit-number">50+</div><div class="benefit-text">серверов в разных странах</div></div>
+<div class="benefit-item"><div class="benefit-number">24/7</div><div class="benefit-text">поддержка на русском</div></div>
+<div class="benefit-item"><div class="benefit-number">0</div><div class="benefit-text">лишних ограничений по трафику</div></div>
+</div>
+</div>
+</section>
+<section class="seo-section">
+<div class="container">
+<div class="seo-content">
+<h2>VPN для безопасного и свободного интернета</h2>
+<p>Норм VPN — это сервис виртуальной частной сети, который помогает безопасно подключаться к интернету, защищать данные и пользоваться привычными сайтами стабильнее.</p>
+<h3>Что такое VPN и зачем он нужен?</h3>
+<p>VPN создаёт защищённый туннель между устройством и интернетом. Трафик шифруется, реальный IP-адрес скрывается, а подключение становится приватнее.</p>
+<h3>Преимущества Норм VPN</h3>
+<ul>
+<li><strong>Высокая скорость соединения</strong> — серверы подходят для видео, мессенджеров и онлайн-игр.</li>
+<li><strong>Надёжное шифрование</strong> — данные проходят через защищённый канал.</li>
+<li><strong>Работа на разных устройствах</strong> — Windows, macOS, Android, iOS, браузеры и роутеры.</li>
+<li><strong>Поддержка на русском</strong> — проще настроить подключение без технической магии.</li>
+</ul>
+<h3>VPN для игр и развлечений</h3>
+<p>Для игр важны стабильность, низкая задержка и защита соединения. Норм VPN подходит для повседневного использования, а VPNUS можно рассмотреть как более игровой вариант.</p>
+<h3>Как начать пользоваться Норм VPN?</h3>
+<p>Добавьте бота в Telegram, получите пробный период на 3 дня, выберите сервер и подключите VPN. Вся настройка занимает несколько минут.</p>
+<h3>Безопасность и конфиденциальность</h3>
+<p>Сервис не требует сложной установки, помогает скрыть IP-адрес, защитить соединение и снизить риск утечек при работе в публичных сетях Wi‑Fi.</p>
+<h3>VPN для России</h3>
+<p>Норм VPN рассчитан на пользователей, которым нужен простой способ сохранить доступ к привычным сайтам, мессенджерам, видео и рабочим инструментам.</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">© 2026 Норм VPN. Все права защищены.</div>
+</footer>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=109386647', 'ym');
+
+        ym(109386647, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+    </script>
+<noscript><div><img alt="" src="https://mc.yandex.ru/watch/109386647" style="position:absolute; left:-9999px;"/></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>

@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#050816" name="theme-color"/>
+<title>VPN не работает: быстрые решения для ПК и телефона</title>
+<link href="https://norm-vpn.github.io/blog/vpn-troubleshooting/" rel="canonical"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
+<meta content="Что делать, если VPN не подключается, тормозит, рвётся или даёт интернет без доступа. Чек-лист для Windows, Android и iPhone." name="description"/>
+<meta content="vpn не работает,vpn не подключается,vpn подключается но нет интернета,впн не подключается на андроид,впн не работает на айфоне,впн не работает на windows,впн не грузит сайты,низкая скорость vpn,как ускорить vpn,высокий пинг с vpn,vpn разрывы соединения,ошибка подключения vpn,dns утечка vpn,webrtc утечка,vpn блокировки,dpi vpn,не открываются сайты через vpn,почему vpn не работает сегодня" name="keywords"/>
+<!-- Open Graph -->
+<meta content="article" property="og:type"/>
+<meta content="VPN не работает: быстрые решения для ПК и телефона" property="og:title"/>
+<meta content="Что делать, если VPN не подключается, тормозит, рвётся или даёт интернет без доступа. Чек-лист для Windows, Android и iPhone." property="og:description"/>
+<meta content="https://norm-vpn.github.io/blog/vpn-troubleshooting/" property="og:url"/>
+<meta content="https://norm-vpn.github.io/assets/hero.png" property="og:image"/>
+<meta content="ru_RU" property="og:locale"/>
+<!-- Twitter -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="VPN не работает: быстрые решения для ПК и телефона" name="twitter:title"/>
+<meta content="Что делать, если VPN не подключается, тормозит, рвётся или даёт интернет без доступа. Чек-лист для Windows, Android и iPhone." name="twitter:description"/>
+<meta content="https://norm-vpn.github.io/assets/hero.png" name="twitter:image"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@700&amp;display=swap" rel="stylesheet"/>
+<!-- Structured Data: Article -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "VPN не работает — быстрые решения: не подключается, нет интернета, низкая скорость, разрывы",
+  "description": "Практическая памятка: что делать, если VPN не подключается, подключается без интернета, тормозит или постоянно рвётся. Чек-лист, причины блокировок, решения для Windows/Android/iPhone и советы по устойчивому соединению.",
+  "image": "https://norm-vpn.github.io/assets/hero.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Норм VPN"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Норм VPN",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://norm-vpn.github.io/assets/hero.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://norm-vpn.github.io/blog/vpn-troubleshooting/"
+  },
+  "datePublished": "2026-01-21",
+  "dateModified": "2026-01-23"
+}
+</script>
+<!-- Structured Data: Breadcrumbs -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://norm-vpn.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://norm-vpn.github.io/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Решение проблем с VPN",
+      "item": "https://norm-vpn.github.io/blog/vpn-troubleshooting/"
+    }
+  ]
+}
+</script>
+<!-- Structured Data: FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Почему VPN не подключается?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Чаще всего мешают блокировки протокола, перегрузка сервера, ограничения сети Wi-Fi/провайдера или конфликт с антивирусом. Обычно помогает смена сервера и протокола, а также подключение через другую сеть."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VPN подключился, но интернета нет — что это?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так бывает из-за DNS, маршрутизации или режима блокировки трафика при разрыве (Kill Switch). Помогает переключение протокола, сервера и обновление DNS; иногда — отключение Kill Switch в настройках."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему VPN стал медленным?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Скорость падает из-за удалённого/перегруженного сервера, слабого Wi-Fi, пиковых нагрузок и выбранного протокола. Быстрее всего обычно работают WireGuard и IKEv2, а также ближайшие серверы."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему VPN постоянно отключается?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Разрывы связаны с нестабильным интернетом, потерями пакетов, перегрузкой роутера или давлением на протокол в сети. Часто помогает смена протокола, подключение через мобильный интернет и выбор устойчивого сервера."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли доверять бесплатным VPN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "У бесплатных сервисов часто ограничены скорость и сервера, встречаются навязчивая реклама и сомнительная приватность. Для стабильности и спокойствия обычно выбирают платные решения."
+      }
+    }
+  ]
+}
+</script>
+<style>
+      :root {
+        --bg1: #0a0f25;
+        --bg2: #0f2255;
+        --card: rgba(255, 255, 255, 0.06);
+        --card2: rgba(255, 255, 255, 0.08);
+        --stroke: rgba(255, 255, 255, 0.18);
+        --text: #ffffff;
+        --muted: #cfd9f5;
+        --muted2: #dbe2f9;
+        --accent: #00c4ff;
+        --grad1: #7758ff;
+        --grad2: #00c4ff;
+        --shadow: rgba(0, 0, 0, 0.35);
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: linear-gradient(180deg, var(--bg1) 0%, var(--bg2) 100%);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      a { color: inherit; text-decoration: none; }
+      .container {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      header {
+        width: 100%;
+        padding: 18px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(10, 15, 37, 0.92);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 18px;
+      }
+      .logo {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: 0.2px;
+        white-space: nowrap;
+      }
+      .nav-links {
+        display: flex;
+        gap: 22px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .nav-links a {
+        font-weight: 600;
+        opacity: 0.95;
+        transition: color 0.25s ease, opacity 0.25s ease;
+      }
+      .nav-links a:hover { color: var(--accent); opacity: 1; }
+      .cta-button {
+        background: linear-gradient(90deg, var(--grad1) 0%, var(--grad2) 100%);
+        color: #fff;
+        padding: 12px 18px;
+        border-radius: 999px;
+        font-weight: 700;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+        white-space: nowrap;
+      }
+      .cta-button:hover { opacity: 0.95; transform: translateY(-1px); }
+
+      /* Layout */
+      main { padding: 64px 0 80px; }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 34px;
+        align-items: start;
+        margin-bottom: 34px;
+      }
+
+      .hero h1 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 40px;
+        line-height: 1.15;
+        margin: 0 0 14px;
+      }
+      .hero p {
+        margin: 0 0 18px;
+        font-size: 18px;
+        color: var(--muted);
+      }
+
+      .pill {
+        display: inline-flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(0, 196, 255, 0.08);
+        border: 1px solid rgba(0, 196, 255, 0.18);
+        color: #dff6ff;
+        font-weight: 700;
+        font-size: 13px;
+        white-space: nowrap;
+      }
+
+      .hero-card {
+        background: var(--card);
+        border: 1px solid var(--stroke);
+        border-radius: 16px;
+        padding: 18px;
+        box-shadow: 0 10px 26px var(--shadow);
+      }
+      .hero-card h3 {
+        font-family: "Montserrat", sans-serif;
+        margin: 0 0 10px;
+        font-size: 18px;
+        letter-spacing: 0.1px;
+      }
+      .hero-card p {
+        margin: 0 0 14px;
+        color: var(--muted2);
+        font-size: 14px;
+      }
+      .hero-card .price {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 10px 0 14px;
+      }
+      .chip {
+        padding: 8px 10px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        font-weight: 700;
+        font-size: 13px;
+        color: #f2f5ff;
+      }
+
+      .button-group {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 10px;
+      }
+      .service-btn {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 16px;
+        border-radius: 999px;
+        font-weight: 800;
+        color: #fff;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+        text-align: center;
+      }
+      .service-btn:hover { opacity: 0.95; transform: translateY(-1px); }
+      .norm-btn { background: linear-gradient(90deg, var(--grad1) 0%, var(--grad2) 100%); }
+      .vpnus-btn { background: linear-gradient(90deg, var(--grad2) 0%, var(--grad1) 100%); }
+
+      /* Content blocks */
+      .content {
+        max-width: 980px;
+        margin: 0 auto;
+      }
+
+      .section {
+        margin-top: 34px;
+        padding-top: 6px;
+      }
+      .section h2 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 30px;
+        margin: 0 0 14px;
+      }
+      .section h3 {
+        font-size: 20px;
+        margin: 22px 0 10px;
+        font-weight: 800;
+      }
+      .section p {
+        margin: 0 0 14px;
+        color: var(--muted2);
+        font-size: 16px;
+      }
+
+      .note {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 14px;
+        padding: 16px;
+        margin: 18px 0;
+      }
+      .note strong { color: #fff; }
+      .note p { margin: 0; color: var(--muted2); font-size: 15px; }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-top: 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        padding: 14px;
+        transition: transform 0.2s ease;
+        min-height: 110px;
+      }
+      .card:hover { transform: translateY(-2px); }
+      .card a { display: block; }
+      .card h4 {
+        margin: 0 0 8px;
+        font-size: 15px;
+        color: #e9f7ff;
+        font-weight: 900;
+      }
+      .card p {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .quicklist {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .step {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        padding: 14px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+      .num {
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        background: rgba(0, 196, 255, 0.14);
+        border: 1px solid rgba(0, 196, 255, 0.22);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 900;
+        color: #dff6ff;
+        flex: 0 0 30px;
+      }
+      .step p { margin: 0; color: var(--muted2); font-size: 15px; }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0 10px;
+        overflow: hidden;
+        border-radius: 14px;
+      }
+      th, td {
+        padding: 12px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        text-align: left;
+        font-size: 14px;
+        vertical-align: top;
+      }
+      th {
+        background: rgba(0, 196, 255, 0.1);
+        color: var(--accent);
+        font-weight: 900;
+      }
+      tr:nth-child(even) td { background: rgba(255, 255, 255, 0.04); }
+
+      /* Wizard */
+      .wizard {
+        margin-top: 16px;
+        padding: 16px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+      .wizard .row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        align-items: center;
+        margin-top: 10px;
+      }
+      select {
+        width: 100%;
+        padding: 12px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(10, 15, 37, 0.6);
+        color: #fff;
+        outline: none;
+        font-weight: 700;
+      }
+      .btn {
+        border: none;
+        cursor: pointer;
+        padding: 12px 16px;
+        border-radius: 999px;
+        font-weight: 900;
+        color: #fff;
+        background: linear-gradient(90deg, var(--grad1) 0%, var(--grad2) 100%);
+        transition: transform 0.2s ease, opacity 0.2s ease;
+        white-space: nowrap;
+      }
+      .btn:hover { opacity: 0.95; transform: translateY(-1px); }
+      .result {
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 196, 255, 0.22);
+        background: rgba(0, 196, 255, 0.08);
+        color: #e6fbff;
+        display: none;
+        font-weight: 700;
+      }
+
+      /* FAQ accordion */
+      .faq {
+        margin-top: 18px;
+      }
+      details {
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 14px;
+        padding: 12px 14px;
+        margin-bottom: 12px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 900;
+        color: #eaf7ff;
+      }
+      details p {
+        margin: 10px 0 0;
+        color: var(--muted2);
+        font-size: 14px;
+      }
+
+      /* Internal links */
+      .internal {
+        margin-top: 34px;
+        padding: 18px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 16px;
+      }
+      .internal h3 {
+        margin: 0 0 12px;
+        color: var(--accent);
+        font-size: 18px;
+      }
+
+      /* Footer */
+      footer {
+        padding: 40px 0;
+        text-align: center;
+        color: rgba(207, 217, 245, 0.75);
+        font-size: 14px;
+      }
+
+      /* Exit banner */
+      .exit-banner {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.85);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+      }
+      .exit-banner.show { display: flex; }
+      .exit-banner-content {
+        background: #0f2255;
+        padding: 26px;
+        border-radius: 16px;
+        text-align: center;
+        max-width: 420px;
+        width: calc(100% - 34px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        position: relative;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+      .exit-banner-content h3 {
+        margin: 0 0 10px;
+        font-size: 22px;
+        color: var(--accent);
+        font-family: "Montserrat", sans-serif;
+      }
+      .exit-banner-content p {
+        margin: 0 0 16px;
+        font-size: 15px;
+        color: var(--muted2);
+      }
+      .exit-banner-content a {
+        display: inline-flex;
+        justify-content: center;
+        padding: 12px 18px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--grad1) 0%, var(--grad2) 100%);
+        color: #fff;
+        font-weight: 900;
+      }
+      .exit-banner-close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        border: none;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        font-size: 20px;
+        cursor: pointer;
+      }
+      .exit-banner-close:hover { background: rgba(255, 255, 255, 0.18); }
+
+      @media (max-width: 920px) {
+        .hero { grid-template-columns: 1fr; }
+        .grid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 520px) {
+        .hero h1 { font-size: 34px; }
+        main { padding-top: 54px; }
+        .wizard .row { grid-template-columns: 1fr; }
+        .btn { width: 100%; }
+      }
+    </style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="logo">Норм VPN</div>
+<nav aria-label="Навигация" class="nav-links">
+<a href="/">Главная</a>
+<a href="/blog/">Блог</a>
+</nav>
+<a class="cta-button" href="https://t.me/normwpn_bot?start=partner_228691787">3 дня бесплатно</a>
+</div>
+</header>
+<main class="container">
+<section class="hero">
+<div>
+<h1>VPN не работает: подключение, скорость, разрывы — починим за пару шагов</h1>
+<p>
+            Бывает жёстко: VPN не подключается, подключается — и внезапно “интернета нет”, сайты не открываются,
+            скорость проседает, а в играх пинг улетает в космос. Здесь собраны быстрые решения и понятная логика
+            диагностики — от простого к точному.
+          </p>
+<div aria-label="Ключевые сценарии" class="pill">
+<span class="badge">не подключается</span>
+<span class="badge">подключился, но нет интернета</span>
+<span class="badge">низкая скорость</span>
+<span class="badge">разрывы соединения</span>
+<span class="badge">не открываются сайты</span>
+<span class="badge">высокий пинг</span>
+</div>
+<div class="note" style="margin-top: 18px;">
+<p>
+<strong>Главная мысль:</strong> ручная возня обычно не нужна.
+              В <strong>Норм VPN</strong> и <strong>VPNUS</strong> всё устроено по принципу “открыл → нажал → пользуешься”.
+              Подробные инструкции уже лежат прямо в описаниях ботов в Telegram — там же подсказки по протоколам и серверам.
+            </p>
+</div>
+</div>
+<aside aria-label="Быстрое подключение" class="hero-card">
+<h3>Рабочие варианты без танцев</h3>
+<p>Два сервиса, которые держатся стабильно даже когда вокруг весело блокируют всё подряд.</p>
+<div aria-label="Цены" class="price">
+<span class="chip">Норм VPN — 149₽/мес</span>
+<span class="chip">VPNUS — 199₽/мес</span>
+</div>
+<div class="button-group">
+<a class="service-btn norm-btn" href="https://t.me/normwpn_bot?start=partner_228691787" rel="noopener noreferrer" target="_blank">
+              Норм VPN — подключиться
+            </a>
+<a class="service-btn vpnus-btn" href="https://t.me/vpnusvpn_bot?start=invite_246079" rel="noopener noreferrer" target="_blank">
+              VPNUS — подключиться
+            </a>
+</div>
+<p style="margin-top: 14px; margin-bottom: 0; font-size: 13px; color: rgba(207,217,245,0.85);">
+            Обновлено: 23 января 2026
+          </p>
+</aside>
+</section>
+<section class="content">
+<section class="section" id="quickfix">
+<h2>Чек-лист на 60 секунд</h2>
+<p>
+            Это короткий маршрут, который чаще всего спасает даже тогда, когда “впн не работает сегодня” выглядит как приговор.
+          </p>
+<div class="quicklist">
+<div class="step">
+<div class="num">1</div>
+<p><strong>Сменить сервер</strong> на ближайший или менее загруженный. Один и тот же город бывает “живой” и “уставший”.</p>
+</div>
+<div class="step">
+<div class="num">2</div>
+<p><strong>Переключить протокол</strong>. Для скорости чаще всего заходят WireGuard/IKEv2, для устойчивости к блокировкам — варианты с усиленным обходом.</p>
+</div>
+<div class="step">
+<div class="num">3</div>
+<p><strong>Поменять сеть</strong>: Wi-Fi → мобильный интернет или наоборот. Иногда сеть душит конкретный протокол.</p>
+</div>
+<div class="step">
+<div class="num">4</div>
+<p><strong>Перезапустить</strong> приложение и устройство. Да, звучит как мем. Но это реально чинит маршрутизацию и “залипшие” сетевые состояния.</p>
+</div>
+</div>
+<div class="note">
+<p>
+              Если хочется вообще без разборок — открываешь <strong>Норм VPN</strong> или <strong>VPNUS</strong>,
+              выбираешь сервер, жмёшь “подключить”, и дальше просто живёшь свою лучшую интернет-жизнь.
+            </p>
+</div>
+</section>
+<section class="section" id="symptoms">
+<h2>Выберите ситуацию — и прыгайте сразу в решение</h2>
+<p>Никакой магии, только понятная причинно-следственная связь.</p>
+<div class="grid">
+<div class="card"><a href="#cantconnect"><h4>VPN не подключается</h4><p>ошибка подключения, вечная загрузка, “не удалось установить соединение”</p></a></div>
+<div class="card"><a href="#nointernet"><h4>Подключился, но нет интернета</h4><p>сайты не открываются, приложения “без сети”, мессенджеры молчат</p></a></div>
+<div class="card"><a href="#slowspeed"><h4>Низкая скорость VPN</h4><p>тормозит видео, плохо грузятся сайты, скорость упала в разы</p></a></div>
+<div class="card"><a href="#disconnects"><h4>Разрывы соединения</h4><p>VPN отваливается, “переподключение” каждые несколько минут</p></a></div>
+<div class="card"><a href="#sitesblocked"><h4>Не открывается конкретный сайт</h4><p>бан по IP, геоблок, капча, “доступ запрещён”</p></a></div>
+<div class="card"><a href="#ping"><h4>Высокий пинг в играх</h4><p>пинг вырос, фризы, потери пакетов, сервер “как будто далеко”</p></a></div>
+</div>
+</section>
+<section class="section" id="table">
+<h2>Быстрая таблица: симптом → причина → действие</h2>
+<p>Сжатая шпаргалка, которую удобно держать под рукой.</p>
+<table aria-label="Таблица причин и решений">
+<thead>
+<tr>
+<th>Симптом</th>
+<th>Чаще всего причина</th>
+<th>Что сделать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VPN не подключается</td>
+<td>Блокировка протокола / перегрузка сервера / конфликт с сетью</td>
+<td>Сменить сервер → сменить протокол → попробовать другую сеть (Wi-Fi/моб.интернет)</td>
+</tr>
+<tr>
+<td>Подключился, но интернета нет</td>
+<td>DNS/маршруты/режим блокировки трафика при разрыве</td>
+<td>Сменить сервер и протокол, обновить DNS, проверить настройки блокировки трафика</td>
+</tr>
+<tr>
+<td>VPN медленный</td>
+<td>Далёкий сервер, слабый Wi-Fi, нагрузка, “тяжёлый” протокол</td>
+<td>Ближайший сервер + быстрый протокол, по возможности провод/5ГГц Wi-Fi</td>
+</tr>
+<tr>
+<td>Разрывы соединения</td>
+<td>Потери пакетов, перегрев/перегруз роутера, нестабильная сеть</td>
+<td>Мобильная сеть/кабель, перезагрузка роутера, смена сервера и протокола</td>
+</tr>
+<tr>
+<td>Сайт не открывается через VPN</td>
+<td>Сайт режет IP-пулы, гео-ограничения, агрессивная защита</td>
+<td>Сменить страну/сервер, открыть в другом браузере, сменить локацию выхода</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="section" id="cantconnect">
+<h2>VPN не подключается</h2>
+<p>
+            Здесь обычно три виновника: протокол “не проходит” в сети, сервер перегружен, либо сеть/антивирус мешают туннелю.
+            Порядок действий — короткий и приятный.
+          </p>
+<h3>Что помогает чаще всего</h3>
+<ul>
+<li>Смена сервера на ближайший и менее загруженный.</li>
+<li>Переключение протокола (скоростной ↔ устойчивый).</li>
+<li>Проверка другой сети: Wi-Fi → мобильный интернет или наоборот.</li>
+<li>Короткая перезагрузка приложения и устройства.</li>
+</ul>
+<div class="note">
+<p>
+              В Telegram-ботах <strong>Норм VPN</strong> и <strong>VPNUS</strong> подсказки по серверам и протоколам уже встроены.
+              Это тот случай, когда “прочитал в описании → нажал → работает”, без лишней философии.
+            </p>
+</div>
+</section>
+<section class="section" id="nointernet">
+<h2>VPN подключился, но интернета нет</h2>
+<p>
+            Этот сценарий звучит как издевательство, но обычно всё решается быстро: проблема чаще в DNS и маршрутах,
+            реже — в режиме блокировки трафика при разрыве.
+          </p>
+<h3>Три шага, которые возвращают связь</h3>
+<ul>
+<li>Сменить сервер и страну выхода.</li>
+<li>Переключить протокол и переподключиться.</li>
+<li>Обновить DNS в системе/приложении (часто есть переключатель внутри клиента).</li>
+</ul>
+<p>
+            Если после отключения VPN “интернета тоже нет” — проверь режим блокировки трафика при разрыве:
+            он создан для приватности, но иногда выглядит как “всё сломалось”.
+          </p>
+</section>
+<section class="section" id="slowspeed">
+<h2>Низкая скорость VPN</h2>
+<p>
+            Нормальная реальность: шифрование добавляет накладные расходы, а удалённый сервер делает маршрут длиннее.
+            Но “низкая скорость vpn” — это не приговор, чаще это настройка выбора.
+          </p>
+<h3>Как вернуть нормальную скорость</h3>
+<ul>
+<li>Ближайший сервер по географии (меньше расстояние — меньше задержка).</li>
+<li>Скоростной протокол (обычно WireGuard/IKEv2).</li>
+<li>Переход на 5ГГц Wi-Fi или провод (если это ПК).</li>
+<li>Смена времени подключения: вечером серверы часто загружены сильнее.</li>
+</ul>
+<div class="note">
+<p>
+<strong>VPNUS</strong> часто выбирают именно под игры и стабильную скорость.
+              <strong>Норм VPN</strong> хорош как универсальный вариант: серфинг, видео, мессенджеры, рабочие задачи.
+            </p>
+</div>
+</section>
+<section class="section" id="disconnects">
+<h2>VPN постоянно отключается (разрывы соединения)</h2>
+<p>
+            Разрывы обычно идут от качества сети: потери пакетов, перегруженный роутер, слабый сигнал, а иногда — давление на протокол.
+            Чаще всего помогает не “сложнее”, а “стабильнее”.
+          </p>
+<h3>Что сделать</h3>
+<ul>
+<li>Проверить другую сеть (особенно если Wi-Fi нестабилен).</li>
+<li>Выбрать сервер ближе и переключить протокол.</li>
+<li>Перезагрузить роутер и отключить лишние “тяжёлые” устройства на сети.</li>
+<li>Если рвётся именно вечером — попробовать другую локацию сервера.</li>
+</ul>
+</section>
+<section class="section" id="sitesblocked">
+<h2>Не открывается конкретный сайт через VPN</h2>
+<p>
+            Некоторые сайты режут известные IP-пулы, другие проверяют страну выхода, третьи включают агрессивную защиту.
+            Иногда выглядит как “впн не грузит”, хотя интернет в целом живой.
+          </p>
+<h3>Практика</h3>
+<ul>
+<li>Сменить страну и сервер (иногда один город работает, другой — нет).</li>
+<li>Открыть сайт в другом браузере или в приватном режиме.</li>
+<li>Выбрать сервер, который меньше “светится” под массовые подключения.</li>
+</ul>
+</section>
+<section class="section" id="ping">
+<h2>Высокий пинг с VPN в играх</h2>
+<p>
+            Пинг растёт, когда маршрут становится длиннее или сервер выбран далеко. В играх важны две вещи:
+            близость к игровым серверам и стабильность без потерь.
+          </p>
+<h3>Как сделать пинг адекватным</h3>
+<ul>
+<li>Выбирать сервер ближе к региону игрового сервера (а не “где красивее флаг”).</li>
+<li>Скоростной протокол и минимальная нагрузка на канал.</li>
+<li>Если игра чувствительна к потерям пакетов — лучше стабильная сеть, чем “супер-скорость на бумаге”.</li>
+</ul>
+<div class="note">
+<p>
+              Для игр часто берут <strong>VPNUS</strong>. Для универсального использования — <strong>Норм VPN</strong>.
+              И там, и там всё включается за пару нажатий.
+            </p>
+</div>
+</section>
+<section class="section" id="wizard">
+<h2>Мини-мастер: быстро подскажет следующий шаг</h2>
+<p>
+            Это не “диагностика по звёздам”, а просто удобная подсказка: что делать первым, вторым и третьим действием.
+          </p>
+<div aria-label="Мастер решения проблем" class="wizard" role="region">
+<div class="row">
+<select aria-label="Выбор проблемы" id="problem-select">
+<option value="connect">VPN не подключается</option>
+<option value="nointernet">Подключился, но интернета нет</option>
+<option value="speed">Скорость слишком низкая</option>
+<option value="disconnect">Соединение постоянно рвётся</option>
+<option value="site">Не открывается конкретный сайт</option>
+<option value="ping">Высокий пинг в играх</option>
+</select>
+<button class="btn" id="show-solution" type="button">Показать</button>
+</div>
+<div aria-live="polite" class="result" id="wizard-result"></div>
+<div style="margin-top: 12px; color: rgba(207,217,245,0.85); font-size: 13px;">
+              Подсказки внутри Telegram-ботов обычно дают самый короткий путь: сервер + протокол под вашу сеть.
+            </div>
+</div>
+</section>
+<section class="section" id="faq">
+<h2>FAQ</h2>
+<p>Короткие ответы, которые экономят время.</p>
+<div aria-label="Частые вопросы" class="faq">
+<details>
+<summary>Почему VPN не работает именно сегодня?</summary>
+<p>
+                Чаще всего меняется ситуация в сети: блокируют протокол, растёт нагрузка на серверы, а некоторые маршруты “проседают”.
+                Обычно помогает смена сервера/протокола и другая сеть. Когда хочется без нервов — Норм VPN (149₽) или VPNUS (199₽).
+              </p>
+</details>
+<details>
+<summary>Можно ли оставить VPN включённым постоянно?</summary>
+<p>
+                Да, особенно на общественных Wi-Fi. Современные протоколы нормально держат скорость и не превращают устройство в обогреватель.
+              </p>
+</details>
+<details>
+<summary>Почему сайты видят мою страну, хотя VPN включён?</summary>
+<p>
+                Обычно это DNS/гео-кэш или неудачная локация сервера. Помогает смена сервера и протокола, а также обновление DNS в настройках клиента.
+              </p>
+</details>
+<details>
+<summary>Что выбрать для игр: Норм VPN или VPNUS?</summary>
+<p>
+                Если приоритет — игры и минимальная задержка, чаще выбирают VPNUS. Если нужен универсальный режим “всё работает и не думаешь” — Норм VPN.
+              </p>
+</details>
+<details>
+<summary>Почему после отключения VPN “интернет пропал”?</summary>
+<p>
+                Иногда остаётся включённым режим блокировки трафика при разрыве/отключении. Он нужен для приватности, но выглядит как “поломка”.
+                Решается переключателем в настройках клиента или перезапуском приложения.
+              </p>
+</details>
+</div>
+</section>
+<section aria-label="Полезное рядом" class="section internal">
+<h3>Полезное рядом</h3>
+<div class="grid" style="margin-top: 10px;">
+<div class="card"><a href="/blog/vpn-setup/"><h4>Подключение и настройка</h4><p>Платформы, протоколы, понятные шаги</p></a></div>
+<div class="card"><a href="/blog/vpn-security-privacy/"><h4>Безопасность и приватность</h4><p>шифрование, защита от утечек, режимы защиты</p></a></div>
+<div class="card"><a href="/blog/vpn-news-trends/"><h4>Блокировки и тренды</h4><p>что меняется и почему некоторые сервисы “падают”</p></a></div>
+</div>
+</section>
+</section>
+</main>
+<footer>
+<div class="container">© 2026 Норм VPN. Все права защищены.</div>
+</footer>
+<div aria-hidden="true" class="exit-banner" id="exit-banner">
+<div aria-label="Предложение попробовать сервис" aria-modal="true" class="exit-banner-content" role="dialog">
+<button aria-label="Закрыть" class="exit-banner-close" type="button">×</button>
+<h3>Не уходите без стабильного подключения</h3>
+<p>Норм VPN включается за пару нажатий. Внутри бота — подсказки по серверам и протоколам.</p>
+<a href="https://t.me/normwpn_bot?start=partner_228691787" rel="noopener noreferrer" target="_blank">
+          Открыть Норм VPN
+        </a>
+</div>
+</div>
+<script>
+      // Wizard logic (контент в HTML уже есть; мастер — просто навигация)
+      (function () {
+        var select = document.getElementById("problem-select");
+        var btn = document.getElementById("show-solution");
+        var box = document.getElementById("wizard-result");
+
+        function set(text) {
+          box.textContent = text;
+          box.style.display = "block";
+        }
+
+        btn.addEventListener("click", function () {
+          var v = select.value;
+
+          if (v === "connect") {
+            set("1) сменить сервер  2) переключить протокол  3) попробовать другую сеть (Wi-Fi/мобильная)  4) перезапустить приложение. Если хочется без ручной возни — Норм VPN или VPNUS.");
+            return;
+          }
+          if (v === "nointernet") {
+            set("1) сменить сервер и страну  2) переключить протокол  3) обновить DNS в настройках клиента  4) проверить режим блокировки трафика при разрыве.");
+            return;
+          }
+          if (v === "speed") {
+            set("1) ближайший сервер  2) скоростной протокол  3) 5ГГц Wi-Fi/кабель  4) переподключение. Для игр часто выбирают VPNUS; для универсального режима — Норм VPN.");
+            return;
+          }
+          if (v === "disconnect") {
+            set("1) проверить качество сети  2) сменить сервер ближе  3) переключить протокол  4) перезагрузить роутер/убрать лишнюю нагрузку  5) попробовать мобильную сеть.");
+            return;
+          }
+          if (v === "site") {
+            set("1) сменить страну/сервер  2) открыть в другом браузере/приватном режиме  3) попробовать другую локацию выхода. Иногда сайт режет конкретные IP-пулы.");
+            return;
+          }
+          if (v === "ping") {
+            set("1) сервер ближе к игровому региону  2) скоростной протокол  3) стабильная сеть без потерь  4) избегать дальних стран. Для низкой задержки чаще берут VPNUS.");
+            return;
+          }
+        });
+      })();
+
+      // Exit intent banner (одна логика, без дублей)
+      (function () {
+        var banner = document.getElementById("exit-banner");
+        var closeBtn = banner ? banner.querySelector(".exit-banner-close") : null;
+        var shown = false;
+
+        function show() {
+          if (shown || !banner) return;
+          banner.classList.add("show");
+          banner.setAttribute("aria-hidden", "false");
+          shown = true;
+        }
+
+        function hide() {
+          if (!banner) return;
+          banner.classList.remove("show");
+          banner.setAttribute("aria-hidden", "true");
+        }
+
+        if (closeBtn) closeBtn.addEventListener("click", hide);
+        if (banner) banner.addEventListener("click", function (e) { if (e.target === banner) hide(); });
+
+        document.addEventListener("mouseleave", function (e) {
+          if (e.clientY <= 0) show();
+        });
+      })();
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+      (function (m, e, t, r, i, k, a) {
+        m[i] =
+          m[i] ||
+          function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) {
+          if (document.scripts[j].src === r) {
+            return;
+          }
+        }
+        (k = e.createElement(t)), (a = e.getElementsByTagName(t)[0]), (k.async = 1), (k.src = r), a.parentNode.insertBefore(k, a);
+      })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=109386647", "ym");
+
+      ym(109386647, "init", {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        accurateTrackBounce: true,
+        trackLinks: true
+      });
+    </script>
+<noscript>
+<div><img alt="" src="https://mc.yandex.ru/watch/109386647" style="position: absolute; left: -9999px;"/></div>
+</noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>
